@@ -3,4 +3,4 @@
 source "https://rubygems.org"
 
 gem "fastlane", "~> 2.211.0"
-gem "dotenv", "~> 2.8"
+gem "dotenv", "~> 3.0"
